@@ -13,14 +13,14 @@
     <modules>
         <module>ch01/taco-cloud</module>
         <module>ch02/taco-cloud</module>
-        <!-- <module>ch03/tacos-jdbctemplate</module>
+        <module>ch03/tacos-jdbctemplate</module>
         <module>ch03/tacos-sd-jpa</module>
         <module>ch03/tacos-sd-jdbc</module>
-        <module>ch04/tacos-sd-cassandra</module>
+        <!-- <module>ch04/tacos-sd-cassandra</module>
         <module>ch04/tacos-sd-mongodb</module>
-        <module>ch05/taco-cloud</module>
+        <module>ch05/taco-cloud</module>-->
         <module>ch05/taco-cloud-sfc</module>
-        <module>ch06/taco-cloud</module>
+        <!--<module>ch06/taco-cloud</module>
         <module>ch07</module>
         <module>ch08/auth-server</module>
         <module>ch08/tacocloud</module>
